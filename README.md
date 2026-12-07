@@ -1,7 +1,6 @@
 # 📐 Apuntes de Métodos Numéricos
 **Referencia principal:** *Métodos Numéricos para Ingenieros* (7.ª ed.) — Steven C. Chapra & Raymond P. Canale.
 
-Este repositorio contiene apuntes teóricos, fórmulas fundamentales y esquemas de algoritmos correspondientes al temario de la asignatura **Métodos Numéricos**[span_0](start_span)[span_0](end_span).
 
 ---
 
