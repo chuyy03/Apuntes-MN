@@ -126,25 +126,4 @@ Los métodos anteriores tienen aplicación directa en el modelado, simulación y
 
 ---
 
-## 🛠️ Cómo crear este repositorio desde tu terminal
 
-Si quieres inicializar el proyecto localmente y subirlo a GitHub usando Git:
-
-```bash
-# 1. Crear carpeta y entrar en ella
-mkdir metodos-numericos-chapra
-cd metodos-numericos-chapra
-
-# 2. Inicializar repositorio
-git init
-
-# 3. Crear el archivo README.md y pegar el contenido
-touch README.md
-
-# 4. Hacer el primer commit y subir a GitHub
-git add README.md
-git commit -m "Docs: Agrega apuntes completos basados en Chapra"
-git branch -M main
-git remote add origin [https://github.com/TU_USUARIO/metodos-numericos-chapra.git](https://github.com/TU_USUARIO/metodos-numericos-chapra.git)
-git push -u origin main
-# Apuntes-MN
